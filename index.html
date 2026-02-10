@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Apartment That Keeps Moving Away</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .article-container {
+            max-width: 800px; 
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 { font-size: 2.5rem; margin-bottom: 10px; font-weight: 700; }
+        h2 { margin-top: 40px; margin-bottom: 20px; color: #2c3e50; }
+        p { margin-bottom: 20px; font-size: 1.1rem; }
+
+        .interactive-map-section {
+            background: #f8f9fa; 
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            border: 1px solid #e9ecef;
+        }
+
+        .controls {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        select {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            background-color: white;
+            cursor: pointer;
+        }
+
+        .chart-block {
+            margin: 40px 0;
+            min-height: 400px; 
+        }
+        
+        footer {
+            margin-top: 80px; 
+            padding: 40px 0;
+            border-top: 1px solid #eee; 
+            text-align: center;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a {
+            color: #5528a3;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="article-container">
+
+    <h1>The Apartment That Keeps Moving Away</h1>
+    <p><i><b>How housing affordability is shaped by prices, supply and time</b></i></p>
+
+    <p>
+        Buying an apartment is often seen as a matter of personal effort: work harder, save more, wait a little longer.
+But data shows that housing affordability depends not only on individual choices,
+but on how the housing market itself is structured.
+    </p>
+
+    <h2>How many years does an apartment cost today?</h2>
+
+    <p>Differences between regions are not always obvious when we look only at prices or salaries.
+They become much clearer when housing cost is translated into time.</p>
+
+    <div class="interactive-map-section">
+        <div class="controls">
+            <label for="yearSelector"><b>Choose the year: </b></label>
+            <select id="yearSelector" onchange="changeMap()">
+                <option value="ID_2020">2020</option>
+                <option value="ID_2021">2021</option>
+                <option value="ID_2022">2022</option>
+                <option value="ID_2023">2023</option>
+                <option value="ID_2024">2024</option>
+                <option value="ID_2025">2025</option>
+            </select>
+        </div>
+        
+
+        <iframe id="mainMapFrame" 
+                src="" 
+                scrolling="no" 
+                frameborder="0" 
+                style="width: 100%; border: none;" 
+                height="600">
+        </iframe>
+    </div>
+<div style="font-size: 0.85rem; color: #666; margin-top: 8px; font-style: italic;">
+   The number of years required to save for an apartment varies significantly across regions, even when using the same saving strategy.
+
+The hero visualization shows the final outcome of market dynamics:
+for many people, buying a home is no longer a short-term goal but a multi-year commitment.
+Even with similar incomes, the ability to afford housing depends heavily on location.
+</div>
+    <h2>When construction does not mean affordability</h2>
+    <p>
+       Housing projects under construction may seem more affordable due to lower prices per square meter.
+However, buyers face long and uncertain waiting periods and receive bare-shell apartments that require additional investment.
+As a result, lower prices often shift costs into time and future expenses rather than improving real affordability.</p>
+
+    <div class="chart-block">
+    <iframe title="Construction in Astana" aria-label="Chart" id="datawrapper-chart-Tx3vH" src="https://datawrapper.dwcdn.net/Tx3vH/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="400"></iframe>
+</div>
+
+      <div style="font-size: 0.85rem; color: #666; margin-top: 8px; font-style: italic;">
+  Most new housing developments in Astana are concentrated in the mid to upper price segments.
+
+The structure of supply tells a different story.
+While the total number of new apartments is high, affordable options make up a relatively small share of the market.
+This suggests that new construction is driven primarily by purchasing power, not by average household income.
+</div>
+
+    <h2>Why housing keeps moving further away</h2>
+    <p>
+       The current situation did not emerge overnight.
+Housing prices increased sharply in recent years and then stabilized at a higher level, changing the entry point into the market.
+    </p>
+
+   <div class="chart-block">
+    <iframe title="Price Dynamics" aria-label="Chart" id="datawrapper-chart-ObR87" src="https://datawrapper.dwcdn.net/ObR87/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="400"></iframe>
+</div>
+<div style="font-size: 0.85rem; color: #666; margin-top: 8px; font-style: italic;">
+  After a sharp increase, prices stabilized at a higher level. The dotted line shows a scenario where current growth rates continue.
+
+Even moderate price growth has a strong long-term effect.
+While people are saving, housing prices continue to rise, pushing the goal further into the future.
+This creates a “moving target” effect, where delaying a purchase makes it more expensive over time.
+</div>
+     <h2>Conclusion</h2>
+    <p>
+        As prices continue to rise, the question is no longer if people should save,
+but how long they are willing to wait.
+Understanding how the market works is the first step toward making informed choices — before time makes those choices even harder.
+    </p>
+<footer>
+        <div class="footer-links">
+            <a href="#">To the top ↑</a>
+        </div>
+        <p>© 2026 | Data Visualization for Journalism</p>
+        <p>Kubiyeva Aruzhan and Rustemova Dariga</p>
+    </footer>
+</div>
+
+<script>
+    const mapIDs = {
+        "ID_2020": "qwtk9", 
+        "ID_2021": "mdd3P",
+        "ID_2022": "d6qwo",
+        "ID_2023": "Q1nUc",
+        "ID_2024": "tyAYD",
+        "ID_2025": "cJcOx"
+    };
+
+    const iframe = document.getElementById('mainMapFrame');
+    const selector = document.getElementById('yearSelector');
+
+    function changeMap() {
+        const selectedID = mapIDs[selector.value];
+        iframe.src = `https://datawrapper.dwcdn.net/${selectedID}/1/`;
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+        changeMap();
+    });
+    window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r=0;r<e.length;r++)if(e[r].contentWindow===a.source){var i=a.data["datawrapper-height"][t]+"px";e[r].style.height=i}}});
+</script>
+
+</body>
+</html>
